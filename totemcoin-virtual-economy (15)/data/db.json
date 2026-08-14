@@ -1,0 +1,4708 @@
+{
+  "users": [
+    {
+      "id": "user_owner_1",
+      "username": "owner",
+      "email": "owner@totemcoin.org",
+      "minecraft_username": "Owner_Totem",
+      "password_hash": "$2b$10$RWXbjtw8Lza7Tc42EkO2JuQfERIsl74YD5XnzivaeUxi9Gg925bDC",
+      "role": "owner",
+      "tc_balance": 6398901.25,
+      "total_deposited": 1000,
+      "total_withdrawn": 0,
+      "total_won": 500,
+      "total_lost": 200,
+      "games_played": 25,
+      "is_banned": false,
+      "is_suspended": false,
+      "muted_until": null,
+      "permissions": [
+        "market.view",
+        "market.manage",
+        "deposits.view",
+        "deposits.approve",
+        "deposits.reject",
+        "withdrawals.view",
+        "withdrawals.approve",
+        "withdrawals.reject",
+        "games.view",
+        "games.manage",
+        "users.view",
+        "users.manage",
+        "chat.moderate",
+        "codes.manage",
+        "audit.view",
+        "settings.manage"
+      ],
+      "created_at": "2026-08-13T03:36:24.930Z",
+      "last_login": "2026-08-13T03:36:24.930Z",
+      "badge": "👑 TOTEM KING",
+      "current_streak": 0,
+      "max_streak": 0
+    },
+    {
+      "id": "user_admin_1",
+      "username": "admin",
+      "email": "admin@totemcoin.org",
+      "minecraft_username": "Admin_Donut",
+      "password_hash": "$2b$10$RWXbjtw8Lza7Tc42EkO2JuvDen5VvmRlsqdSLRwLDBZG8N5xr34Y2",
+      "role": "admin",
+      "tc_balance": 6389401.25,
+      "total_deposited": 500,
+      "total_withdrawn": 0,
+      "total_won": 250,
+      "total_lost": 100,
+      "games_played": 15,
+      "is_banned": false,
+      "is_suspended": false,
+      "muted_until": null,
+      "permissions": [
+        "market.view",
+        "market.manage",
+        "deposits.view",
+        "deposits.approve",
+        "deposits.reject",
+        "withdrawals.view",
+        "withdrawals.approve",
+        "withdrawals.reject",
+        "games.view",
+        "games.manage",
+        "users.view",
+        "users.manage",
+        "chat.moderate",
+        "codes.manage",
+        "audit.view",
+        "settings.manage"
+      ],
+      "created_at": "2026-08-13T03:36:24.930Z",
+      "last_login": "2026-08-13T03:36:24.930Z",
+      "current_streak": 0,
+      "max_streak": 0
+    },
+    {
+      "id": "user_notch88",
+      "username": "Notch88",
+      "email": "notch@minecraft.net",
+      "minecraft_username": "Notch88",
+      "password_hash": "$2b$10$RWXbjtw8Lza7Tc42EkO2JueY7FywpODQBrfm9x5FJjGMCywcnE6I2",
+      "role": "user",
+      "tc_balance": 6388913.73,
+      "total_deposited": 25,
+      "total_withdrawn": 10,
+      "total_won": 15.5,
+      "total_lost": 18.02,
+      "games_played": 12,
+      "is_banned": false,
+      "is_suspended": false,
+      "muted_until": null,
+      "permissions": [],
+      "created_at": "2026-08-13T03:36:24.930Z",
+      "last_login": "2026-08-13T03:36:24.930Z",
+      "current_streak": 0,
+      "max_streak": 0
+    },
+    {
+      "id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "email": "nroxxy98@gmail.com",
+      "minecraft_username": "Llaserboom1",
+      "password_hash": "$2b$10$kXAuUjElsBDw7GaFWVhLjOlfP9c9U4drav2ewc5vRhkNt1AKvLCWu",
+      "role": "owner",
+      "tc_balance": 680.6041073799133,
+      "total_deposited": 102000000000000,
+      "total_withdrawn": 0,
+      "total_won": 370111724.354108,
+      "total_lost": 3489370504,
+      "games_played": 90,
+      "is_banned": false,
+      "is_suspended": false,
+      "muted_until": null,
+      "permissions": [
+        "market.view",
+        "market.manage",
+        "deposits.view",
+        "deposits.approve",
+        "deposits.reject",
+        "withdrawals.view",
+        "withdrawals.approve",
+        "withdrawals.reject",
+        "games.view",
+        "games.manage",
+        "users.view",
+        "users.manage",
+        "chat.moderate",
+        "codes.manage",
+        "audit.view",
+        "settings.manage"
+      ],
+      "created_at": "2026-08-13T03:53:50.447Z",
+      "last_login": "2026-08-13T07:42:05.755Z",
+      "current_streak": 0,
+      "max_streak": 2,
+      "total_wagered": 3858634130
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_1786605351907_ox44",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "minecraft_username": "Llaserboom1",
+      "email": "nroxxy98@gmail.com",
+      "donut_amount": 100000000000000,
+      "tc_amount": 3115180000,
+      "rate": 31.1518,
+      "proof": "None",
+      "note": "",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T07:15:51.907Z",
+      "processed_by": "Llaserboom1",
+      "processed_at": "2026-08-13T07:15:56.288Z"
+    },
+    {
+      "id": "dep_1786603099032_tr3f",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "minecraft_username": "Llaserboom1",
+      "email": "nroxxy98@gmail.com",
+      "donut_amount": 1000000000000,
+      "tc_amount": 900,
+      "rate": 0.0009,
+      "proof": "None",
+      "note": "",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T06:38:19.032Z",
+      "processed_by": "Llaserboom1",
+      "processed_at": "2026-08-13T06:38:23.810Z"
+    },
+    {
+      "id": "dep_1786597698726_ibsr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "minecraft_username": "Llaserboom1",
+      "email": "nroxxy98@gmail.com",
+      "donut_amount": 1000000000000,
+      "tc_amount": 890000,
+      "rate": 0.89,
+      "proof": "None",
+      "note": "",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T05:08:18.726Z",
+      "processed_by": "Llaserboom1",
+      "processed_at": "2026-08-13T05:08:25.568Z"
+    },
+    {
+      "id": "dep_1001",
+      "user_id": "user_notch88",
+      "username": "Notch88",
+      "minecraft_username": "Notch88",
+      "email": "notch@minecraft.net",
+      "donut_amount": 10000000,
+      "tc_amount": 8.7,
+      "rate": 0.87,
+      "proof": "TXN_DONUT_9941",
+      "note": "First deposit via TotemBot in-game",
+      "status": "COMPLETED",
+      "created_at": "2026-08-12T03:36:24.930Z",
+      "processed_by": "admin",
+      "processed_at": "2026-08-12T04:43:04.930Z"
+    }
+  ],
+  "withdrawals": [],
+  "transactions": [
+    {
+      "id": "txn_gm_cf_1786611376668",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "GAME_LOSS",
+      "amount_tc": 2,
+      "amount_donut": 0,
+      "balance_before": 3121580278.4700003,
+      "balance_after": 3121580276.47,
+      "description": "Coinflip (totem): LOST -2 TC",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T08:56:16.668Z"
+    },
+    {
+      "id": "txn_dep_app_1786605356288",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "DEPOSIT",
+      "amount_tc": 3115180000,
+      "amount_donut": 100000000000000,
+      "balance_before": 893880.82,
+      "balance_after": 3116073880.82,
+      "description": "Approved deposit of 100,000,000,000,000 Donut Cash (+3115180000 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T07:15:56.288Z"
+    },
+    {
+      "id": "txn_dep_app_1786603103810",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "DEPOSIT",
+      "amount_tc": 900,
+      "amount_donut": 1000000000000,
+      "balance_before": 892980.82,
+      "balance_after": 893880.82,
+      "description": "Approved deposit of 1,000,000,000,000 Donut Cash (+900 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T06:38:23.810Z"
+    },
+    {
+      "id": "txn_evt_1786602985946",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "REDEEM",
+      "amount_tc": 5,
+      "amount_donut": 0,
+      "balance_before": 892975.82,
+      "balance_after": 892980.82,
+      "description": "Claimed event reward for [fuck all] (+5 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T06:36:25.946Z"
+    },
+    {
+      "id": "txn_gm_cf_1786598153534",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "GAME_WIN",
+      "amount_tc": 518,
+      "amount_donut": 0,
+      "balance_before": 891478.8,
+      "balance_after": 891996.8,
+      "description": "Coinflip (totem): WON + 518 TC",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T05:15:53.534Z"
+    },
+    {
+      "id": "txn_dep_app_1786597705568",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "DEPOSIT",
+      "amount_tc": 890000,
+      "amount_donut": 1000000000000,
+      "balance_before": 78.8,
+      "balance_after": 890078.8,
+      "description": "Approved deposit of 1,000,000,000,000 Donut Cash (+890000 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T05:08:25.568Z"
+    },
+    {
+      "id": "txn_evt_1786595329443",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "REDEEM",
+      "amount_tc": 50,
+      "amount_donut": 0,
+      "balance_before": 10,
+      "balance_after": 60,
+      "description": "Claimed event reward for [🏆 DonutSMP High Roller Tournament] (+50 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T04:28:49.443Z"
+    },
+    {
+      "id": "txn_evt_1786595328463",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "type": "REDEEM",
+      "amount_tc": 10,
+      "amount_donut": 0,
+      "balance_before": 0,
+      "balance_after": 10,
+      "description": "Claimed event reward for [🔥 Double XP Weekend Surge] (+10 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T04:28:48.463Z"
+    },
+    {
+      "id": "txn_adj_1786594707294",
+      "user_id": "user_owner_1",
+      "username": "owner",
+      "type": "ADMIN_ADJUST",
+      "amount_tc": 9000,
+      "amount_donut": 0,
+      "balance_before": 1000,
+      "balance_after": 10000,
+      "description": "Admin balance adjustment by Llaserboom1. Reason: n",
+      "status": "COMPLETED",
+      "created_at": "2026-08-13T04:18:27.294Z"
+    },
+    {
+      "id": "txn_init_100",
+      "user_id": "user_notch88",
+      "username": "Notch88",
+      "type": "DEPOSIT",
+      "amount_tc": 8.7,
+      "amount_donut": 10000000,
+      "balance_before": 3.78,
+      "balance_after": 12.48,
+      "description": "Approved deposit of 10,000,000 Donut Cash (8.70 TC)",
+      "status": "COMPLETED",
+      "created_at": "2026-08-12T04:43:04.930Z"
+    }
+  ],
+  "market_settings": {
+    "base_rate": 0.985,
+    "current_rate": 0.985,
+    "volatility": 0.015,
+    "is_paused": false,
+    "min_rate": 0.5,
+    "max_rate": 3.5,
+    "last_updated": "2026-08-13T10:11:25.134Z"
+  },
+  "market_history": [
+    {
+      "timestamp": "2026-08-13T07:31:25.135Z",
+      "rate": 0.7222
+    },
+    {
+      "timestamp": "2026-08-13T07:33:25.135Z",
+      "rate": 0.7265
+    },
+    {
+      "timestamp": "2026-08-13T07:35:25.135Z",
+      "rate": 0.7349
+    },
+    {
+      "timestamp": "2026-08-13T07:37:25.135Z",
+      "rate": 0.7384
+    },
+    {
+      "timestamp": "2026-08-13T07:39:25.135Z",
+      "rate": 0.7423
+    },
+    {
+      "timestamp": "2026-08-13T07:41:25.135Z",
+      "rate": 0.7465
+    },
+    {
+      "timestamp": "2026-08-13T07:43:25.135Z",
+      "rate": 0.7477
+    },
+    {
+      "timestamp": "2026-08-13T07:45:25.135Z",
+      "rate": 0.7493
+    },
+    {
+      "timestamp": "2026-08-13T07:47:25.135Z",
+      "rate": 0.7466
+    },
+    {
+      "timestamp": "2026-08-13T07:49:25.135Z",
+      "rate": 0.7468
+    },
+    {
+      "timestamp": "2026-08-13T07:51:25.135Z",
+      "rate": 0.7505
+    },
+    {
+      "timestamp": "2026-08-13T07:53:25.135Z",
+      "rate": 0.7521
+    },
+    {
+      "timestamp": "2026-08-13T07:55:25.135Z",
+      "rate": 0.7523
+    },
+    {
+      "timestamp": "2026-08-13T07:57:25.135Z",
+      "rate": 0.7583
+    },
+    {
+      "timestamp": "2026-08-13T07:59:25.135Z",
+      "rate": 0.7646
+    },
+    {
+      "timestamp": "2026-08-13T08:01:25.135Z",
+      "rate": 0.7677
+    },
+    {
+      "timestamp": "2026-08-13T08:03:25.135Z",
+      "rate": 0.7748
+    },
+    {
+      "timestamp": "2026-08-13T08:05:25.135Z",
+      "rate": 0.7836
+    },
+    {
+      "timestamp": "2026-08-13T08:07:25.135Z",
+      "rate": 0.7856
+    },
+    {
+      "timestamp": "2026-08-13T08:09:25.135Z",
+      "rate": 0.7915
+    },
+    {
+      "timestamp": "2026-08-13T08:11:25.135Z",
+      "rate": 0.7974
+    },
+    {
+      "timestamp": "2026-08-13T08:13:25.135Z",
+      "rate": 0.7984
+    },
+    {
+      "timestamp": "2026-08-13T08:15:25.135Z",
+      "rate": 0.7973
+    },
+    {
+      "timestamp": "2026-08-13T08:17:25.135Z",
+      "rate": 0.7982
+    },
+    {
+      "timestamp": "2026-08-13T08:19:25.135Z",
+      "rate": 0.7991
+    },
+    {
+      "timestamp": "2026-08-13T08:21:25.135Z",
+      "rate": 0.7997
+    },
+    {
+      "timestamp": "2026-08-13T08:23:25.135Z",
+      "rate": 0.8039
+    },
+    {
+      "timestamp": "2026-08-13T08:25:25.135Z",
+      "rate": 0.8027
+    },
+    {
+      "timestamp": "2026-08-13T08:27:25.135Z",
+      "rate": 0.8084
+    },
+    {
+      "timestamp": "2026-08-13T08:29:25.135Z",
+      "rate": 0.8119
+    },
+    {
+      "timestamp": "2026-08-13T08:31:25.135Z",
+      "rate": 0.8192
+    },
+    {
+      "timestamp": "2026-08-13T08:33:25.135Z",
+      "rate": 0.8217
+    },
+    {
+      "timestamp": "2026-08-13T08:35:25.135Z",
+      "rate": 0.8295
+    },
+    {
+      "timestamp": "2026-08-13T08:37:25.135Z",
+      "rate": 0.8373
+    },
+    {
+      "timestamp": "2026-08-13T08:39:25.135Z",
+      "rate": 0.8401
+    },
+    {
+      "timestamp": "2026-08-13T08:41:25.135Z",
+      "rate": 0.8471
+    },
+    {
+      "timestamp": "2026-08-13T08:43:25.135Z",
+      "rate": 0.8473
+    },
+    {
+      "timestamp": "2026-08-13T08:45:25.135Z",
+      "rate": 0.8525
+    },
+    {
+      "timestamp": "2026-08-13T08:47:25.135Z",
+      "rate": 0.8544
+    },
+    {
+      "timestamp": "2026-08-13T08:49:25.135Z",
+      "rate": 0.8508
+    },
+    {
+      "timestamp": "2026-08-13T08:51:25.135Z",
+      "rate": 0.8536
+    },
+    {
+      "timestamp": "2026-08-13T08:53:25.135Z",
+      "rate": 0.8532
+    },
+    {
+      "timestamp": "2026-08-13T08:55:25.135Z",
+      "rate": 0.8565
+    },
+    {
+      "timestamp": "2026-08-13T08:57:25.135Z",
+      "rate": 0.8572
+    },
+    {
+      "timestamp": "2026-08-13T08:59:25.135Z",
+      "rate": 0.8628
+    },
+    {
+      "timestamp": "2026-08-13T09:01:25.135Z",
+      "rate": 0.8672
+    },
+    {
+      "timestamp": "2026-08-13T09:03:25.135Z",
+      "rate": 0.874
+    },
+    {
+      "timestamp": "2026-08-13T09:05:25.135Z",
+      "rate": 0.8766
+    },
+    {
+      "timestamp": "2026-08-13T09:07:25.135Z",
+      "rate": 0.8848
+    },
+    {
+      "timestamp": "2026-08-13T09:09:25.135Z",
+      "rate": 0.8921
+    },
+    {
+      "timestamp": "2026-08-13T09:11:25.135Z",
+      "rate": 0.8937
+    },
+    {
+      "timestamp": "2026-08-13T09:13:25.135Z",
+      "rate": 0.8994
+    },
+    {
+      "timestamp": "2026-08-13T09:15:25.135Z",
+      "rate": 0.9024
+    },
+    {
+      "timestamp": "2026-08-13T09:17:25.135Z",
+      "rate": 0.9033
+    },
+    {
+      "timestamp": "2026-08-13T09:19:25.135Z",
+      "rate": 0.9066
+    },
+    {
+      "timestamp": "2026-08-13T09:21:25.135Z",
+      "rate": 0.9063
+    },
+    {
+      "timestamp": "2026-08-13T09:23:25.135Z",
+      "rate": 0.9047
+    },
+    {
+      "timestamp": "2026-08-13T09:25:25.135Z",
+      "rate": 0.908
+    },
+    {
+      "timestamp": "2026-08-13T09:27:25.135Z",
+      "rate": 0.9096
+    },
+    {
+      "timestamp": "2026-08-13T09:29:25.135Z",
+      "rate": 0.9133
+    },
+    {
+      "timestamp": "2026-08-13T09:31:25.135Z",
+      "rate": 0.9165
+    },
+    {
+      "timestamp": "2026-08-13T09:33:25.135Z",
+      "rate": 0.9208
+    },
+    {
+      "timestamp": "2026-08-13T09:35:25.135Z",
+      "rate": 0.9287
+    },
+    {
+      "timestamp": "2026-08-13T09:37:25.135Z",
+      "rate": 0.9338
+    },
+    {
+      "timestamp": "2026-08-13T09:39:25.135Z",
+      "rate": 0.9417
+    },
+    {
+      "timestamp": "2026-08-13T09:41:25.135Z",
+      "rate": 0.9434
+    },
+    {
+      "timestamp": "2026-08-13T09:43:25.135Z",
+      "rate": 0.95
+    },
+    {
+      "timestamp": "2026-08-13T09:45:25.135Z",
+      "rate": 0.9515
+    },
+    {
+      "timestamp": "2026-08-13T09:47:25.135Z",
+      "rate": 0.956
+    },
+    {
+      "timestamp": "2026-08-13T09:49:25.135Z",
+      "rate": 0.959
+    },
+    {
+      "timestamp": "2026-08-13T09:51:25.135Z",
+      "rate": 0.9587
+    },
+    {
+      "timestamp": "2026-08-13T09:53:25.135Z",
+      "rate": 0.9573
+    },
+    {
+      "timestamp": "2026-08-13T09:55:25.135Z",
+      "rate": 0.9571
+    },
+    {
+      "timestamp": "2026-08-13T09:57:25.135Z",
+      "rate": 0.9607
+    },
+    {
+      "timestamp": "2026-08-13T09:59:25.135Z",
+      "rate": 0.9601
+    },
+    {
+      "timestamp": "2026-08-13T10:01:25.135Z",
+      "rate": 0.9644
+    },
+    {
+      "timestamp": "2026-08-13T10:03:25.135Z",
+      "rate": 0.9673
+    },
+    {
+      "timestamp": "2026-08-13T10:05:25.135Z",
+      "rate": 0.9771
+    },
+    {
+      "timestamp": "2026-08-13T10:07:25.135Z",
+      "rate": 0.9807
+    },
+    {
+      "timestamp": "2026-08-13T10:09:25.135Z",
+      "rate": 0.985
+    }
+  ],
+  "game_sessions": [
+    {
+      "id": "gm_mn_1786615714348",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          12
+        ],
+        "mine_locations": [
+          12,
+          24,
+          11
+        ]
+      },
+      "created_at": "2026-08-13T10:08:34.348Z"
+    },
+    {
+      "id": "gm_mn_1786615712400",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          20
+        ],
+        "mine_locations": [
+          20,
+          14,
+          19
+        ]
+      },
+      "created_at": "2026-08-13T10:08:32.400Z"
+    },
+    {
+      "id": "gm_mn_1786615709903",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          16
+        ],
+        "mine_locations": [
+          16,
+          24,
+          18
+        ]
+      },
+      "created_at": "2026-08-13T10:08:29.903Z"
+    },
+    {
+      "id": "gm_bj_1786615653851",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 8000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "3",
+            "rank": 3
+          },
+          {
+            "suit": "♠",
+            "value": "K",
+            "rank": 10
+          },
+          {
+            "suit": "♣",
+            "value": "A",
+            "rank": 11
+          },
+          {
+            "suit": "♣",
+            "value": "J",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "10",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "Q",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:33.851Z"
+    },
+    {
+      "id": "gm_bj_1786615649970",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 8000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "6",
+            "rank": 6
+          },
+          {
+            "suit": "♣",
+            "value": "7",
+            "rank": 7
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♣",
+            "value": "7",
+            "rank": 7,
+            "hidden": false
+          },
+          {
+            "suit": "♦",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "3",
+            "rank": 3
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:29.970Z"
+    },
+    {
+      "id": "gm_bj_1786615648443",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 8000,
+      "multiplier": 2,
+      "payout_tc": 16000,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10
+          },
+          {
+            "suit": "♠",
+            "value": "A",
+            "rank": 11
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♦",
+            "value": "J",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:28.443Z"
+    },
+    {
+      "id": "gm_bj_1786615645326",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 8000,
+      "multiplier": 1,
+      "payout_tc": 8000,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "Q",
+            "rank": 10
+          },
+          {
+            "suit": "♣",
+            "value": "K",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "10",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "Q",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:25.326Z"
+    },
+    {
+      "id": "gm_bj_1786615640043",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 300000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "6",
+            "rank": 6
+          },
+          {
+            "suit": "♣",
+            "value": "2",
+            "rank": 2
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "5",
+            "rank": 5,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "2",
+            "rank": 2,
+            "hidden": false
+          },
+          {
+            "suit": "♦",
+            "value": "Q",
+            "rank": 10
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:20.043Z"
+    },
+    {
+      "id": "gm_bj_1786615632798",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 488000000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "8",
+            "rank": 8
+          },
+          {
+            "suit": "♠",
+            "value": "3",
+            "rank": 3
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "10",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "3",
+            "rank": 3,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "8",
+            "rank": 8
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:12.798Z"
+    },
+    {
+      "id": "gm_bj_1786615626930",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 244000000,
+      "multiplier": 2,
+      "payout_tc": 488000000,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "10",
+            "rank": 10
+          },
+          {
+            "suit": "♥",
+            "value": "Q",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "7",
+            "rank": 7,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "10",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:07:06.930Z"
+    },
+    {
+      "id": "gm_bj_1786615619515",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 122000000,
+      "multiplier": 2,
+      "payout_tc": 244000000,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "8",
+            "rank": 8
+          },
+          {
+            "suit": "♣",
+            "value": "3",
+            "rank": 3
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♦",
+            "value": "2",
+            "rank": 2,
+            "hidden": false
+          },
+          {
+            "suit": "♠",
+            "value": "7",
+            "rank": 7,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "5",
+            "rank": 5
+          },
+          {
+            "suit": "♦",
+            "value": "8",
+            "rank": 8
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:06:59.515Z"
+    },
+    {
+      "id": "gm_bj_1786615611745",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 50000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "4",
+            "rank": 4
+          },
+          {
+            "suit": "♣",
+            "value": "7",
+            "rank": 7
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♣",
+            "value": "A",
+            "rank": 11,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "K",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:06:51.745Z"
+    },
+    {
+      "id": "gm_bj_1786615605429",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 50000,
+      "multiplier": 1,
+      "payout_tc": 50000,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "A",
+            "rank": 11
+          },
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♣",
+            "value": "3",
+            "rank": 3,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "10",
+            "rank": 10
+          }
+        ]
+      },
+      "created_at": "2026-08-13T10:06:45.429Z"
+    },
+    {
+      "id": "gm_bj_1786613499778",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 100,
+      "multiplier": 2,
+      "payout_tc": 200,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "5",
+            "rank": 5
+          },
+          {
+            "suit": "♣",
+            "value": "10",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "3",
+            "rank": 3,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "6",
+            "rank": 6,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "4",
+            "rank": 4
+          },
+          {
+            "suit": "♦",
+            "value": "Q",
+            "rank": 10
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:31:39.778Z"
+    },
+    {
+      "id": "gm_bj_1786613496665",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 100,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "8",
+            "rank": 8
+          },
+          {
+            "suit": "♦",
+            "value": "6",
+            "rank": 6
+          },
+          {
+            "suit": "♦",
+            "value": "A",
+            "rank": 11
+          },
+          {
+            "suit": "♦",
+            "value": "2",
+            "rank": 2
+          },
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♦",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "2",
+            "rank": 2,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:31:36.665Z"
+    },
+    {
+      "id": "gm_mn_1786613311286",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 3000000000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          2,
+          7,
+          21,
+          16,
+          13,
+          14,
+          6,
+          10,
+          17,
+          12,
+          11,
+          18,
+          19,
+          24
+        ],
+        "mine_locations": [
+          22,
+          24,
+          8
+        ]
+      },
+      "created_at": "2026-08-13T09:28:31.286Z"
+    },
+    {
+      "id": "gm_mn_1786613294092",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 3000000,
+      "multiplier": 1.26,
+      "payout_tc": 3779220.78,
+      "result": "WIN",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          11,
+          16
+        ],
+        "mine_locations": [
+          14,
+          2,
+          9
+        ]
+      },
+      "created_at": "2026-08-13T09:28:14.092Z"
+    },
+    {
+      "id": "gm_mn_1786612967584",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 100,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          20,
+          15,
+          4,
+          9
+        ],
+        "mine_locations": [
+          3,
+          9,
+          18
+        ]
+      },
+      "created_at": "2026-08-13T09:22:47.584Z"
+    },
+    {
+      "id": "gm_bj_1786611806349",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 2,
+      "payout_tc": 400,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♥",
+            "value": "9",
+            "rank": 9
+          },
+          {
+            "suit": "♠",
+            "value": "A",
+            "rank": 11
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♣",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "3",
+            "rank": 3,
+            "hidden": false
+          },
+          {
+            "suit": "♦",
+            "value": "6",
+            "rank": 6
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:26.349Z"
+    },
+    {
+      "id": "gm_bj_1786611799614",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 2,
+      "payout_tc": 400,
+      "result": "WIN",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "Q",
+            "rank": 10
+          },
+          {
+            "suit": "♦",
+            "value": "9",
+            "rank": 9
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♠",
+            "value": "4",
+            "rank": 4,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "4",
+            "rank": 4
+          },
+          {
+            "suit": "♠",
+            "value": "K",
+            "rank": 10
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:19.614Z"
+    },
+    {
+      "id": "gm_bj_1786611795427",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♠",
+            "value": "A",
+            "rank": 11
+          },
+          {
+            "suit": "♦",
+            "value": "8",
+            "rank": 8
+          },
+          {
+            "suit": "♥",
+            "value": "9",
+            "rank": 9
+          },
+          {
+            "suit": "♥",
+            "value": "5",
+            "rank": 5
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "4",
+            "rank": 4,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:15.427Z"
+    },
+    {
+      "id": "gm_bj_1786611791391",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♥",
+            "value": "4",
+            "rank": 4
+          },
+          {
+            "suit": "♥",
+            "value": "Q",
+            "rank": 10
+          },
+          {
+            "suit": "♥",
+            "value": "5",
+            "rank": 5
+          },
+          {
+            "suit": "♠",
+            "value": "J",
+            "rank": 10
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "J",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♠",
+            "value": "A",
+            "rank": 11,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:11.391Z"
+    },
+    {
+      "id": "gm_bj_1786611786608",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "7",
+            "rank": 7
+          },
+          {
+            "suit": "♥",
+            "value": "7",
+            "rank": 7
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "7",
+            "rank": 7,
+            "hidden": false
+          },
+          {
+            "suit": "♠",
+            "value": "8",
+            "rank": 8,
+            "hidden": false
+          },
+          {
+            "suit": "♠",
+            "value": "4",
+            "rank": 4
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:06.608Z"
+    },
+    {
+      "id": "gm_bj_1786611783425",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♦",
+            "value": "4",
+            "rank": 4
+          },
+          {
+            "suit": "♦",
+            "value": "4",
+            "rank": 4
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♣",
+            "value": "K",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♣",
+            "value": "J",
+            "rank": 10,
+            "hidden": false
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:03:03.425Z"
+    },
+    {
+      "id": "gm_bj_1786611778309",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Blackjack",
+      "wager_tc": 200,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "player_hand": [
+          {
+            "suit": "♥",
+            "value": "K",
+            "rank": 10
+          },
+          {
+            "suit": "♦",
+            "value": "7",
+            "rank": 7
+          }
+        ],
+        "dealer_hand": [
+          {
+            "suit": "♠",
+            "value": "2",
+            "rank": 2,
+            "hidden": false
+          },
+          {
+            "suit": "♦",
+            "value": "10",
+            "rank": 10,
+            "hidden": false
+          },
+          {
+            "suit": "♥",
+            "value": "8",
+            "rank": 8
+          }
+        ]
+      },
+      "created_at": "2026-08-13T09:02:58.309Z"
+    },
+    {
+      "id": "gm_mn_1786611403408",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 24,
+        "revealed": [
+          17
+        ],
+        "mine_locations": [
+          2,
+          14,
+          10,
+          5,
+          21,
+          7,
+          3,
+          18,
+          8,
+          11,
+          9,
+          22,
+          1,
+          20,
+          0,
+          16,
+          23,
+          24,
+          6,
+          4,
+          13,
+          15,
+          17,
+          19
+        ]
+      },
+      "created_at": "2026-08-13T08:56:43.408Z"
+    },
+    {
+      "id": "gm_mn_1786611401829",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 24,
+        "revealed": [
+          17
+        ],
+        "mine_locations": [
+          19,
+          7,
+          21,
+          20,
+          16,
+          22,
+          12,
+          8,
+          9,
+          0,
+          18,
+          6,
+          3,
+          11,
+          4,
+          24,
+          17,
+          1,
+          23,
+          5,
+          15,
+          13,
+          2,
+          10
+        ]
+      },
+      "created_at": "2026-08-13T08:56:41.829Z"
+    },
+    {
+      "id": "gm_mn_1786611399226",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 24,
+        "revealed": [
+          17
+        ],
+        "mine_locations": [
+          24,
+          12,
+          11,
+          17,
+          1,
+          0,
+          16,
+          5,
+          13,
+          15,
+          23,
+          7,
+          19,
+          20,
+          4,
+          2,
+          3,
+          10,
+          14,
+          22,
+          8,
+          18,
+          9,
+          6
+        ]
+      },
+      "created_at": "2026-08-13T08:56:39.226Z"
+    },
+    {
+      "id": "gm_mn_1786611396913",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 24,
+        "revealed": [
+          17
+        ],
+        "mine_locations": [
+          19,
+          0,
+          24,
+          11,
+          12,
+          17,
+          3,
+          5,
+          1,
+          18,
+          13,
+          10,
+          4,
+          15,
+          8,
+          16,
+          22,
+          14,
+          23,
+          6,
+          9,
+          21,
+          20,
+          2
+        ]
+      },
+      "created_at": "2026-08-13T08:56:36.913Z"
+    },
+    {
+      "id": "gm_mn_1786611394868",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 24,
+        "revealed": [
+          17
+        ],
+        "mine_locations": [
+          6,
+          11,
+          10,
+          23,
+          22,
+          5,
+          18,
+          16,
+          4,
+          7,
+          13,
+          19,
+          9,
+          14,
+          0,
+          21,
+          15,
+          20,
+          8,
+          1,
+          12,
+          2,
+          3,
+          17
+        ]
+      },
+      "created_at": "2026-08-13T08:56:34.868Z"
+    },
+    {
+      "id": "gm_mn_1786611390026",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 1.68,
+      "payout_tc": 3.35,
+      "result": "WIN",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          16,
+          11,
+          12,
+          7
+        ],
+        "mine_locations": [
+          8,
+          9,
+          1
+        ]
+      },
+      "created_at": "2026-08-13T08:56:30.026Z"
+    },
+    {
+      "id": "gm_cf_1786611376668",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Coinflip",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "choice": "totem",
+        "outcome": "donut"
+      },
+      "created_at": "2026-08-13T08:56:16.668Z"
+    },
+    {
+      "id": "gm_cr_win_1786611223027",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 100000,
+      "multiplier": 1.18,
+      "payout_tc": 118000,
+      "result": "WIN",
+      "game_data": {
+        "crash_point": 1.18
+      },
+      "created_at": "2026-08-13T08:53:43.027Z"
+    },
+    {
+      "id": "gm_cr_win_1786611177444",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 100000,
+      "multiplier": 2,
+      "payout_tc": 200000,
+      "result": "WIN",
+      "game_data": {
+        "crash_point": 2
+      },
+      "created_at": "2026-08-13T08:52:57.444Z"
+    },
+    {
+      "id": "gm_cr_loss_1786610789652",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 1000000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "crash_point": 1.232564985179429
+      },
+      "created_at": "2026-08-13T08:46:29.652Z"
+    },
+    {
+      "id": "gm_cr_win_1786610739555",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 2,
+      "multiplier": 1.21,
+      "payout_tc": 2.42,
+      "result": "WIN",
+      "game_data": {
+        "crash_point": 1.21
+      },
+      "created_at": "2026-08-13T08:45:39.555Z"
+    },
+    {
+      "id": "gm_mn_1786609882102",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          16,
+          11,
+          6
+        ],
+        "mine_locations": [
+          3,
+          6,
+          18
+        ]
+      },
+      "created_at": "2026-08-13T08:31:22.102Z"
+    },
+    {
+      "id": "gm_mn_1786609525200",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          22,
+          12
+        ],
+        "mine_locations": [
+          18,
+          12,
+          1
+        ]
+      },
+      "created_at": "2026-08-13T08:25:25.200Z"
+    },
+    {
+      "id": "gm_mn_1786609310030",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 100,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          20,
+          14,
+          5,
+          10,
+          6
+        ],
+        "mine_locations": [
+          4,
+          15,
+          6
+        ]
+      },
+      "created_at": "2026-08-13T08:21:50.030Z"
+    },
+    {
+      "id": "gm_mn_1786609304814",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 100,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          23,
+          10
+        ],
+        "mine_locations": [
+          19,
+          20,
+          10
+        ]
+      },
+      "created_at": "2026-08-13T08:21:44.814Z"
+    },
+    {
+      "id": "gm_mn_1786609291876",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mines": 3,
+        "revealed": [
+          21,
+          11,
+          12,
+          7
+        ],
+        "mine_locations": [
+          16,
+          7,
+          0
+        ]
+      },
+      "created_at": "2026-08-13T08:21:31.876Z"
+    },
+    {
+      "id": "gm_cr_1786607616229",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 2,
+      "multiplier": 1.5,
+      "payout_tc": 3,
+      "result": "WIN",
+      "game_data": {
+        "crashPoint": 7.1,
+        "cashoutAt": 1.5
+      },
+      "created_at": "2026-08-13T07:53:36.229Z"
+    },
+    {
+      "id": "gm_rl_1786607598787",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Roulette",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "winningNumber": 5,
+        "winningColor": "red",
+        "bet_type": "green"
+      },
+      "created_at": "2026-08-13T07:53:18.787Z"
+    },
+    {
+      "id": "gm_rl_1786607595949",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Roulette",
+      "wager_tc": 2,
+      "multiplier": 14,
+      "payout_tc": 28,
+      "result": "WIN",
+      "game_data": {
+        "winningNumber": 2,
+        "winningColor": "green",
+        "bet_type": "green"
+      },
+      "created_at": "2026-08-13T07:53:15.949Z"
+    },
+    {
+      "id": "gm_rl_1786607589065",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Roulette",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "winningNumber": 10,
+        "winningColor": "black",
+        "bet_type": "red"
+      },
+      "created_at": "2026-08-13T07:53:09.065Z"
+    },
+    {
+      "id": "gm_hl_1786607583952",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 8,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T07:53:03.952Z"
+    },
+    {
+      "id": "gm_hl_1786607019433",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 8,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T07:43:39.433Z"
+    },
+    {
+      "id": "gm_hl_1786606930773",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 6,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T07:42:10.773Z"
+    },
+    {
+      "id": "gm_hl_1786606929965",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 1,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T07:42:09.965Z"
+    },
+    {
+      "id": "gm_mn_1786606829066",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          5,
+          13,
+          8
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:40:29.066Z"
+    },
+    {
+      "id": "gm_mn_1786606826850",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          13,
+          11
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:40:26.850Z"
+    },
+    {
+      "id": "gm_hl_1786606820170",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 8,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T07:40:20.170Z"
+    },
+    {
+      "id": "gm_hl_1786606819130",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 12,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T07:40:19.130Z"
+    },
+    {
+      "id": "gm_hl_1786606818170",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 1.85,
+      "payout_tc": 3.7,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 6,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T07:40:18.170Z"
+    },
+    {
+      "id": "gm_hl_1786606817101",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 6,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T07:40:17.101Z"
+    },
+    {
+      "id": "gm_mn_1786606494411",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          13,
+          22,
+          19
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:34:54.411Z"
+    },
+    {
+      "id": "gm_mn_1786606492067",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          3,
+          2,
+          15
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:34:52.067Z"
+    },
+    {
+      "id": "gm_mn_1786606489989",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          0,
+          21,
+          16
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:49.989Z"
+    },
+    {
+      "id": "gm_mn_1786606488999",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          17,
+          21,
+          0
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:48.999Z"
+    },
+    {
+      "id": "gm_mn_1786606488240",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          0,
+          18,
+          17
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:48.240Z"
+    },
+    {
+      "id": "gm_mn_1786606486093",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          2,
+          24,
+          20
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:34:46.093Z"
+    },
+    {
+      "id": "gm_mn_1786606485403",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          0,
+          17,
+          13
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:45.403Z"
+    },
+    {
+      "id": "gm_mn_1786606484435",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          18,
+          1,
+          0
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:44.435Z"
+    },
+    {
+      "id": "gm_mn_1786606479840",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          7,
+          0,
+          13
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:39.840Z"
+    },
+    {
+      "id": "gm_mn_1786606478560",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          0,
+          19,
+          20
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:38.560Z"
+    },
+    {
+      "id": "gm_mn_1786606476464",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          0,
+          3,
+          23
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T07:34:36.464Z"
+    },
+    {
+      "id": "gm_hl_1786606470409",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 2,
+      "multiplier": 1.85,
+      "payout_tc": 3.7,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 11,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T07:34:30.409Z"
+    },
+    {
+      "id": "gm_mn_1786606277753",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          20,
+          21,
+          11
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:31:17.753Z"
+    },
+    {
+      "id": "gm_mn_1786606276227",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          11,
+          22,
+          13
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:31:16.227Z"
+    },
+    {
+      "id": "gm_mn_1786606274570",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 2,
+      "multiplier": 2.13,
+      "payout_tc": 4.26,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          19,
+          15
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T07:31:14.570Z"
+    },
+    {
+      "id": "gm_rl_1786598194658",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Roulette",
+      "wager_tc": 518,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "winningNumber": 8,
+        "winningColor": "black",
+        "bet_type": "red"
+      },
+      "created_at": "2026-08-13T05:16:34.658Z"
+    },
+    {
+      "id": "gm_mn_1786598187603",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 518,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "mineLocations": [
+          12,
+          16,
+          18
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": true
+      },
+      "created_at": "2026-08-13T05:16:27.603Z"
+    },
+    {
+      "id": "gm_mn_1786598181886",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 518,
+      "multiplier": 2.13,
+      "payout_tc": 1103.34,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          21,
+          20,
+          10
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T05:16:21.886Z"
+    },
+    {
+      "id": "gm_mn_1786598178588",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 518,
+      "multiplier": 2.13,
+      "payout_tc": 1103.34,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          7,
+          16,
+          10
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T05:16:18.588Z"
+    },
+    {
+      "id": "gm_mn_1786598176648",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 518,
+      "multiplier": 2.13,
+      "payout_tc": 1103.34,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          9,
+          21,
+          23
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T05:16:16.648Z"
+    },
+    {
+      "id": "gm_cr_1786598164194",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 518,
+      "multiplier": 1.5,
+      "payout_tc": 777,
+      "result": "WIN",
+      "game_data": {
+        "crashPoint": 3,
+        "cashoutAt": 1.5
+      },
+      "created_at": "2026-08-13T05:16:04.194Z"
+    },
+    {
+      "id": "gm_cf_1786598153534",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Coinflip",
+      "wager_tc": 518,
+      "multiplier": 2,
+      "payout_tc": 1036,
+      "result": "WIN",
+      "game_data": {
+        "choice": "totem",
+        "outcome": "totem"
+      },
+      "created_at": "2026-08-13T05:15:53.534Z"
+    },
+    {
+      "id": "gm_hl_1786598136816",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 1.85,
+      "payout_tc": 1850,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 7,
+        "prediction": "lower"
+      },
+      "created_at": "2026-08-13T05:15:36.816Z"
+    },
+    {
+      "id": "gm_hl_1786598135518",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 5,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T05:15:35.518Z"
+    },
+    {
+      "id": "gm_hl_1786598134577",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 2,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T05:15:34.577Z"
+    },
+    {
+      "id": "gm_hl_1786598133831",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 1.85,
+      "payout_tc": 1850,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 8,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T05:15:33.831Z"
+    },
+    {
+      "id": "gm_hl_1786598132763",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 1.85,
+      "payout_tc": 1850,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 13,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T05:15:32.763Z"
+    },
+    {
+      "id": "gm_hl_1786598130572",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "HighLow",
+      "wager_tc": 1000,
+      "multiplier": 1.85,
+      "payout_tc": 1850,
+      "result": "WIN",
+      "game_data": {
+        "curCard": 7,
+        "nextCard": 7,
+        "prediction": "higher"
+      },
+      "created_at": "2026-08-13T05:15:30.572Z"
+    },
+    {
+      "id": "gm_rl_1786597619635",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Roulette",
+      "wager_tc": 10,
+      "multiplier": 0,
+      "payout_tc": 0,
+      "result": "LOSS",
+      "game_data": {
+        "winningNumber": 9,
+        "winningColor": "black",
+        "bet_type": "red"
+      },
+      "created_at": "2026-08-13T05:06:59.635Z"
+    },
+    {
+      "id": "gm_cr_1786597582262",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Crash",
+      "wager_tc": 10,
+      "multiplier": 1.5,
+      "payout_tc": 15,
+      "result": "WIN",
+      "game_data": {
+        "crashPoint": 2.4,
+        "cashoutAt": 1.5
+      },
+      "created_at": "2026-08-13T05:06:22.262Z"
+    },
+    {
+      "id": "gm_mn_1786597565173",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "game": "Mines",
+      "wager_tc": 10,
+      "multiplier": 2.13,
+      "payout_tc": 21.3,
+      "result": "WIN",
+      "game_data": {
+        "mineLocations": [
+          16,
+          3,
+          22
+        ],
+        "revealedTiles": [
+          0,
+          4,
+          12
+        ],
+        "hitMine": false
+      },
+      "created_at": "2026-08-13T05:06:05.173Z"
+    },
+    {
+      "id": "gm_101",
+      "user_id": "user_notch88",
+      "username": "Notch88",
+      "game": "Coinflip",
+      "wager_tc": 2,
+      "multiplier": 2,
+      "payout_tc": 4,
+      "result": "WIN",
+      "game_data": {
+        "side": "heads",
+        "rolled": "heads"
+      },
+      "created_at": "2026-08-13T02:36:24.931Z"
+    }
+  ],
+  "game_settings": {
+    "coinflip_enabled": true,
+    "dice_enabled": true,
+    "roulette_enabled": true,
+    "crash_enabled": true,
+    "mines_enabled": true,
+    "highlow_enabled": true,
+    "min_bet": 0.1,
+    "max_bet": 518,
+    "max_payout": 5000,
+    "maintenance_mode": false,
+    "reward_multiplier": 2,
+    "surge_active": true,
+    "daily_reward_tc": 1.5,
+    "chat_slowmode": true,
+    "house_edge_percent": 2,
+    "win_probabilities": {
+      "roulette": 36,
+      "crash": 23,
+      "mines": 36,
+      "blackjack": 31
+    }
+  },
+  "chat_messages": [
+    {
+      "id": "msg_1786608413414",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "text": "hlo",
+      "timestamp": "2026-08-13T08:06:53.414Z",
+      "badge": "OWNER",
+      "is_deleted": false
+    },
+    {
+      "id": "msg_1786608623998",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "text": "yea wsg",
+      "timestamp": "2026-08-13T08:10:23.998Z",
+      "badge": "OWNER",
+      "is_deleted": false,
+      "reply_to": "msg_1786608413414"
+    },
+    {
+      "id": "msg_1786614037696",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "text": "/balace",
+      "timestamp": "2026-08-13T09:40:37.696Z",
+      "badge": "OWNER",
+      "is_deleted": false
+    }
+  ],
+  "redeem_codes": [
+    {
+      "code": "DONUT-271MRN",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T07:08:10.023Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T07:08:10.023Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUT-D5L8ML",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T07:08:10.023Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T07:08:10.023Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUT-AYDSD3",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T07:08:10.023Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T07:08:10.023Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUT-S1CEHA",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T07:08:10.023Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T07:08:10.023Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUT-VISLZ1",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T07:08:10.023Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T07:08:10.023Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUTSMP-2L4S77",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T06:57:52.230Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:57:52.230Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUTSMP-I5HRLX",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T06:57:52.230Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:57:52.230Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUTSMP-R1XG1E",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T06:57:52.230Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:57:52.230Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUTSMP-N2ATRQ",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T06:57:52.230Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:57:52.230Z",
+      "is_active": true
+    },
+    {
+      "code": "DONUTSMP-HHLZUL",
+      "tc_reward": 1,
+      "max_uses": 10,
+      "current_uses": 0,
+      "expires_at": "2026-09-12T06:57:52.230Z",
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:57:52.230Z",
+      "is_active": true
+    },
+    {
+      "code": "TOTEM-WELCOME-100",
+      "tc_reward": 1,
+      "max_uses": 100,
+      "current_uses": 1,
+      "expires_at": "2026-09-12T03:36:24.931Z",
+      "created_by": "owner",
+      "created_at": "2026-08-13T03:36:24.930Z",
+      "is_active": true
+    }
+  ],
+  "redeem_usage": [
+    {
+      "id": "use_1",
+      "code": "TOTEM-WELCOME-100",
+      "user_id": "user_notch88",
+      "username": "Notch88",
+      "tc_reward": 1,
+      "redeemed_at": "2026-08-12T05:23:04.931Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1786607837921_wu7g",
+      "user_id": "user_owner_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6388888.75 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T07:57:17.921Z"
+    },
+    {
+      "id": "notif_1786607837920_vjoz",
+      "user_id": "user_admin_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6388888.75 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T07:57:17.920Z"
+    },
+    {
+      "id": "notif_1786607837919_ixln",
+      "user_id": "user_notch88",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6388888.75 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T07:57:17.919Z"
+    },
+    {
+      "id": "notif_1786607837918_25rf",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6388888.75 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T07:57:17.918Z"
+    },
+    {
+      "id": "notif_1786605356289_z6up",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Deposit Approved",
+      "message": "Your deposit of 100,000,000,000,000 Donut Cash (3115180000 TC) has been approved!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T07:15:56.289Z"
+    },
+    {
+      "id": "notif_1786603103811_a1jx",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Deposit Approved",
+      "message": "Your deposit of 1,000,000,000,000 Donut Cash (900 TC) has been approved!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T06:38:23.811Z"
+    },
+    {
+      "id": "notif_1786602985947_45t6",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Event Reward Claimed",
+      "message": "You claimed +5 TC from event \"fuck all\"!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T06:36:25.947Z"
+    },
+    {
+      "id": "notif_1786598307864_of0j",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "📢 Broadcast: testing",
+      "message": "fuckc u hehe",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T05:18:27.864Z"
+    },
+    {
+      "id": "notif_1786598307864_ar70",
+      "user_id": "user_notch88",
+      "title": "📢 Broadcast: testing",
+      "message": "fuckc u hehe",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T05:18:27.864Z"
+    },
+    {
+      "id": "notif_1786598307864_0gp0",
+      "user_id": "user_admin_1",
+      "title": "📢 Broadcast: testing",
+      "message": "fuckc u hehe",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T05:18:27.864Z"
+    },
+    {
+      "id": "notif_1786598307863_xy03",
+      "user_id": "user_owner_1",
+      "title": "📢 Broadcast: testing",
+      "message": "fuckc u hehe",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T05:18:27.863Z"
+    },
+    {
+      "id": "notif_1786597705568_gv5q",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Deposit Approved",
+      "message": "Your deposit of 1,000,000,000,000 Donut Cash (890000 TC) has been approved!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T05:08:25.568Z"
+    },
+    {
+      "id": "notif_1786596620326_k0ha",
+      "user_id": "user_admin_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:50:20.326Z"
+    },
+    {
+      "id": "notif_1786596620326_hoon",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:50:20.326Z"
+    },
+    {
+      "id": "notif_1786596620326_92jh",
+      "user_id": "user_notch88",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:50:20.326Z"
+    },
+    {
+      "id": "notif_1786596620326_piy0",
+      "user_id": "user_owner_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:50:20.326Z"
+    },
+    {
+      "id": "notif_1786596272379_5doh",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "📢 Broadcast: adasdasd",
+      "message": "asdasd",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T04:44:32.379Z"
+    },
+    {
+      "id": "notif_1786596272379_jffw",
+      "user_id": "user_notch88",
+      "title": "📢 Broadcast: adasdasd",
+      "message": "asdasd",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T04:44:32.379Z"
+    },
+    {
+      "id": "notif_1786596272378_h45s",
+      "user_id": "user_admin_1",
+      "title": "📢 Broadcast: adasdasd",
+      "message": "asdasd",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T04:44:32.378Z"
+    },
+    {
+      "id": "notif_1786596272378_v34r",
+      "user_id": "user_owner_1",
+      "title": "📢 Broadcast: adasdasd",
+      "message": "asdasd",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-08-13T04:44:32.378Z"
+    },
+    {
+      "id": "notif_1786596159699_k7e5",
+      "user_id": "user_notch88",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:42:39.699Z"
+    },
+    {
+      "id": "notif_1786596159698_w1l1",
+      "user_id": "user_owner_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:42:39.698Z"
+    },
+    {
+      "id": "notif_1786596159698_ctkp",
+      "user_id": "user_admin_1",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:42:39.698Z"
+    },
+    {
+      "id": "notif_1786596159697_1bvf",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "🌧️ TC Rain Received!",
+      "message": "You received +6.25 TC from admin Drop Party! (Admin Community Rain)",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:42:39.697Z"
+    },
+    {
+      "id": "notif_1786595329443_9rpv",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Event Reward Claimed",
+      "message": "You claimed +50 TC from event \"🏆 DonutSMP High Roller Tournament\"!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:28:49.443Z"
+    },
+    {
+      "id": "notif_1786595328463_9kim",
+      "user_id": "user_1786593230447_0ra8",
+      "title": "Event Reward Claimed",
+      "message": "You claimed +10 TC from event \"🔥 Double XP Weekend Surge\"!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-13T04:28:48.463Z"
+    },
+    {
+      "id": "notif_1",
+      "user_id": "user_notch88",
+      "title": "Deposit Approved",
+      "message": "Your deposit of 10,000,000 Donut Cash (8.70 TC) has been approved!",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-08-12T04:43:04.931Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "anc_1786598307863",
+      "title": "testing",
+      "message": "fuckc u hehe",
+      "type": "Event",
+      "is_active": true,
+      "created_at": "2026-08-13T05:18:27.863Z"
+    },
+    {
+      "id": "anc_1786596272378",
+      "title": "adasdasd",
+      "message": "asdasd",
+      "type": "Information",
+      "is_active": true,
+      "created_at": "2026-08-13T04:44:32.378Z"
+    },
+    {
+      "id": "anc_1",
+      "title": "DonutSMP Season 14 Launch",
+      "message": "Official exchange rate configured: 1,000,000 Donut Cash = 0.87 TC.",
+      "type": "Event",
+      "is_active": true,
+      "created_at": "2026-08-13T03:36:24.930Z"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "audit_1786615789950_z36z",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.325 TC (-35%).",
+      "previous_value": "0.5",
+      "new_value": "0.325",
+      "created_at": "2026-08-13T10:09:49.950Z"
+    },
+    {
+      "id": "audit_1786615789453_c5ga",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.3575 TC (-35%).",
+      "previous_value": "0.55",
+      "new_value": "0.3575",
+      "created_at": "2026-08-13T10:09:49.453Z"
+    },
+    {
+      "id": "audit_1786615788923_8bqz",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_INCREASE",
+      "details": "📊 Market rate increased by Admin Llaserboom1 to 1M Donut Cash = 0.55 TC (+10%).",
+      "previous_value": "0.5",
+      "new_value": "0.55",
+      "created_at": "2026-08-13T10:09:48.923Z"
+    },
+    {
+      "id": "audit_1786615779799_0fga",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "RATE_CHANGED",
+      "details": "Updated DonutSMP exchange rate from 0.5 to 0.13",
+      "previous_value": "0.5",
+      "new_value": "0.13",
+      "created_at": "2026-08-13T10:09:39.799Z"
+    },
+    {
+      "id": "audit_1786615776710_8er0",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:09:36.710Z"
+    },
+    {
+      "id": "audit_1786615753881_27ew",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:09:13.881Z"
+    },
+    {
+      "id": "audit_1786615748570_efyy",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "RATE_CHANGED",
+      "details": "Updated DonutSMP exchange rate from 0.24 to 0.24",
+      "previous_value": "0.24",
+      "new_value": "0.24",
+      "created_at": "2026-08-13T10:09:08.570Z"
+    },
+    {
+      "id": "audit_1786615748551_ks56",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "RATE_CHANGED",
+      "details": "Updated DonutSMP exchange rate from 0.8689 to 0.24",
+      "previous_value": "0.8689",
+      "new_value": "0.24",
+      "created_at": "2026-08-13T10:09:08.551Z"
+    },
+    {
+      "id": "audit_1786615691936_cpbr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.936Z"
+    },
+    {
+      "id": "audit_1786615691927_vs9r",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.928Z"
+    },
+    {
+      "id": "audit_1786615691918_593u",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.918Z"
+    },
+    {
+      "id": "audit_1786615691911_pfvx",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.911Z"
+    },
+    {
+      "id": "audit_1786615691900_yq7t",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.900Z"
+    },
+    {
+      "id": "audit_1786615691892_46jl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.892Z"
+    },
+    {
+      "id": "audit_1786615691883_qnc3",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.883Z"
+    },
+    {
+      "id": "audit_1786615691858_ntbl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "WIN_PROBABILITIES_UPDATED",
+      "details": "Updated per-game win probabilities",
+      "created_at": "2026-08-13T10:08:11.858Z"
+    },
+    {
+      "id": "audit_1786615667612_5y2f",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "RATE_CHANGED",
+      "details": "Updated DonutSMP exchange rate from 0.545 to 0.87",
+      "previous_value": "0.545",
+      "new_value": "0.87",
+      "created_at": "2026-08-13T10:07:47.612Z"
+    },
+    {
+      "id": "audit_1786614083056_vdrx",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.5464 TC (-35%).",
+      "previous_value": "0.8406",
+      "new_value": "0.5464",
+      "created_at": "2026-08-13T09:41:23.056Z"
+    },
+    {
+      "id": "audit_1786614080475_g3qo",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.8406 TC (-35%).",
+      "previous_value": "1.2932",
+      "new_value": "0.8406",
+      "created_at": "2026-08-13T09:41:20.475Z"
+    },
+    {
+      "id": "audit_1786608372884_ww8i",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 1.3 TC (-35%).",
+      "previous_value": "2",
+      "new_value": "1.3",
+      "created_at": "2026-08-13T08:06:12.884Z"
+    },
+    {
+      "id": "audit_1786607837922_las7",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "TC_RAIN_TRIGGERED",
+      "details": "Distributed 25555555 TC rain across 4 users (+6388888.75 TC each)",
+      "created_at": "2026-08-13T07:57:17.922Z"
+    },
+    {
+      "id": "audit_1786607816064_hbzl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "CHAT_CLEARED",
+      "details": "Cleared global chat messages history",
+      "created_at": "2026-08-13T07:56:56.064Z"
+    },
+    {
+      "id": "audit_1786606925759_wfst",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T07:42:05.759Z"
+    },
+    {
+      "id": "audit_1786606464427_1atj",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T07:34:24.427Z"
+    },
+    {
+      "id": "audit_1786605356290_m4ey",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_APPROVED",
+      "details": "Approved deposit dep_1786605351907_ox44 for user Llaserboom1 (+3115180000 TC)",
+      "created_at": "2026-08-13T07:15:56.290Z"
+    },
+    {
+      "id": "audit_1786605351923_6fmd",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_CREATED",
+      "details": "Submitted deposit request: 100,000,000,000,000 Donut Cash -> 3115180000 TC",
+      "created_at": "2026-08-13T07:15:51.923Z"
+    },
+    {
+      "id": "audit_1786604890024_3gv0",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "REDEEM_CODES_GENERATED",
+      "details": "Generated 5 redeem codes (+1 TC)",
+      "created_at": "2026-08-13T07:08:10.024Z"
+    },
+    {
+      "id": "audit_1786604272231_4bzy",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "REDEEM_CODES_GENERATED",
+      "details": "Generated 5 redeem codes (+1 TC)",
+      "created_at": "2026-08-13T06:57:52.231Z"
+    },
+    {
+      "id": "audit_1786603915808_kude",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 31.1518 TC (-35%).",
+      "previous_value": "47.9258",
+      "new_value": "31.1518",
+      "created_at": "2026-08-13T06:51:55.808Z"
+    },
+    {
+      "id": "audit_1786603914647_33gi",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 47.9258 TC (-35%).",
+      "previous_value": "73.732",
+      "new_value": "47.9258",
+      "created_at": "2026-08-13T06:51:54.647Z"
+    },
+    {
+      "id": "audit_1786603913290_cij4",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 73.732 TC (-35%).",
+      "previous_value": "113.4338",
+      "new_value": "73.732",
+      "created_at": "2026-08-13T06:51:53.290Z"
+    },
+    {
+      "id": "audit_1786603912186_s7yl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 113.4338 TC (-35%).",
+      "previous_value": "174.5135",
+      "new_value": "113.4338",
+      "created_at": "2026-08-13T06:51:52.186Z"
+    },
+    {
+      "id": "audit_1786603911553_tr1b",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 174.5135 TC (+40%).",
+      "previous_value": "124.6525",
+      "new_value": "174.5135",
+      "created_at": "2026-08-13T06:51:51.553Z"
+    },
+    {
+      "id": "audit_1786603911067_2f8r",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_DECREASE",
+      "details": "📊 Market rate decreased by Admin Llaserboom1 to 1M Donut Cash = 124.6525 TC (-10%).",
+      "previous_value": "138.5028",
+      "new_value": "124.6525",
+      "created_at": "2026-08-13T06:51:51.067Z"
+    },
+    {
+      "id": "audit_1786603894290_671z",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 138.5028 TC (+40%).",
+      "previous_value": "98.9306",
+      "new_value": "138.5028",
+      "created_at": "2026-08-13T06:51:34.290Z"
+    },
+    {
+      "id": "audit_1786603894112_w6z3",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 98.9306 TC (+40%).",
+      "previous_value": "70.6647",
+      "new_value": "98.9306",
+      "created_at": "2026-08-13T06:51:34.112Z"
+    },
+    {
+      "id": "audit_1786603893961_ounu",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 70.6647 TC (+40%).",
+      "previous_value": "50.4748",
+      "new_value": "70.6647",
+      "created_at": "2026-08-13T06:51:33.961Z"
+    },
+    {
+      "id": "audit_1786603893805_9y7k",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 50.4748 TC (+40%).",
+      "previous_value": "36.0534",
+      "new_value": "50.4748",
+      "created_at": "2026-08-13T06:51:33.805Z"
+    },
+    {
+      "id": "audit_1786603893649_iqmy",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 36.0534 TC (+40%).",
+      "previous_value": "25.7524",
+      "new_value": "36.0534",
+      "created_at": "2026-08-13T06:51:33.649Z"
+    },
+    {
+      "id": "audit_1786603893491_ppxi",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 25.7524 TC (+40%).",
+      "previous_value": "18.3946",
+      "new_value": "25.7524",
+      "created_at": "2026-08-13T06:51:33.491Z"
+    },
+    {
+      "id": "audit_1786603893341_mmvn",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 18.3946 TC (+40%).",
+      "previous_value": "13.139",
+      "new_value": "18.3946",
+      "created_at": "2026-08-13T06:51:33.341Z"
+    },
+    {
+      "id": "audit_1786603893206_d9v9",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 13.139 TC (+40%).",
+      "previous_value": "9.385",
+      "new_value": "13.139",
+      "created_at": "2026-08-13T06:51:33.206Z"
+    },
+    {
+      "id": "audit_1786603893061_r1im",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 9.385 TC (+40%).",
+      "previous_value": "6.7036",
+      "new_value": "9.385",
+      "created_at": "2026-08-13T06:51:33.061Z"
+    },
+    {
+      "id": "audit_1786603892911_qucx",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 6.7036 TC (+40%).",
+      "previous_value": "4.7883",
+      "new_value": "6.7036",
+      "created_at": "2026-08-13T06:51:32.911Z"
+    },
+    {
+      "id": "audit_1786603892740_ab40",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 4.7883 TC (+40%).",
+      "previous_value": "3.4202",
+      "new_value": "4.7883",
+      "created_at": "2026-08-13T06:51:32.740Z"
+    },
+    {
+      "id": "audit_1786603892614_h3zv",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 3.4202 TC (+40%).",
+      "previous_value": "2.443",
+      "new_value": "3.4202",
+      "created_at": "2026-08-13T06:51:32.614Z"
+    },
+    {
+      "id": "audit_1786603892455_eqtr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 2.443 TC (+40%).",
+      "previous_value": "1.745",
+      "new_value": "2.443",
+      "created_at": "2026-08-13T06:51:32.455Z"
+    },
+    {
+      "id": "audit_1786603892310_qqz8",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 1.745 TC (+40%).",
+      "previous_value": "1.2464",
+      "new_value": "1.745",
+      "created_at": "2026-08-13T06:51:32.310Z"
+    },
+    {
+      "id": "audit_1786603892160_emdr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 1.2464 TC (+40%).",
+      "previous_value": "0.8903",
+      "new_value": "1.2464",
+      "created_at": "2026-08-13T06:51:32.160Z"
+    },
+    {
+      "id": "audit_1786603892010_1sjz",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.8903 TC (+40%).",
+      "previous_value": "0.6359",
+      "new_value": "0.8903",
+      "created_at": "2026-08-13T06:51:32.010Z"
+    },
+    {
+      "id": "audit_1786603891848_3jk8",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.6359 TC (+40%).",
+      "previous_value": "0.4542",
+      "new_value": "0.6359",
+      "created_at": "2026-08-13T06:51:31.848Z"
+    },
+    {
+      "id": "audit_1786603891678_4gx0",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.4542 TC (+40%).",
+      "previous_value": "0.3244",
+      "new_value": "0.4542",
+      "created_at": "2026-08-13T06:51:31.678Z"
+    },
+    {
+      "id": "audit_1786603891516_236b",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.3244 TC (+40%).",
+      "previous_value": "0.2317",
+      "new_value": "0.3244",
+      "created_at": "2026-08-13T06:51:31.516Z"
+    },
+    {
+      "id": "audit_1786603891175_yfx3",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.2317 TC (+40%).",
+      "previous_value": "0.1655",
+      "new_value": "0.2317",
+      "created_at": "2026-08-13T06:51:31.175Z"
+    },
+    {
+      "id": "audit_1786603890995_5q0b",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.1655 TC (+40%).",
+      "previous_value": "0.1182",
+      "new_value": "0.1655",
+      "created_at": "2026-08-13T06:51:30.995Z"
+    },
+    {
+      "id": "audit_1786603890817_ng98",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.1182 TC (+40%).",
+      "previous_value": "0.0844",
+      "new_value": "0.1182",
+      "created_at": "2026-08-13T06:51:30.817Z"
+    },
+    {
+      "id": "audit_1786603889683_ntw3",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0844 TC (+40%).",
+      "previous_value": "0.0603",
+      "new_value": "0.0844",
+      "created_at": "2026-08-13T06:51:29.683Z"
+    },
+    {
+      "id": "audit_1786603855531_twib",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0603 TC (+40%).",
+      "previous_value": "0.0431",
+      "new_value": "0.0603",
+      "created_at": "2026-08-13T06:50:55.531Z"
+    },
+    {
+      "id": "audit_1786603855195_zkae",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0431 TC (+40%).",
+      "previous_value": "0.0308",
+      "new_value": "0.0431",
+      "created_at": "2026-08-13T06:50:55.195Z"
+    },
+    {
+      "id": "audit_1786603854532_qdrh",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0308 TC (+40%).",
+      "previous_value": "0.022",
+      "new_value": "0.0308",
+      "created_at": "2026-08-13T06:50:54.532Z"
+    },
+    {
+      "id": "audit_1786603853678_b8bo",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.022 TC (+40%).",
+      "previous_value": "0.0157",
+      "new_value": "0.022",
+      "created_at": "2026-08-13T06:50:53.678Z"
+    },
+    {
+      "id": "audit_1786603685136_zl5g",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0157 TC (+40%).",
+      "previous_value": "0.0112",
+      "new_value": "0.0157",
+      "created_at": "2026-08-13T06:48:05.136Z"
+    },
+    {
+      "id": "audit_1786603684990_axq1",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0112 TC (+40%).",
+      "previous_value": "0.008",
+      "new_value": "0.0112",
+      "created_at": "2026-08-13T06:48:04.990Z"
+    },
+    {
+      "id": "audit_1786603684830_otu5",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.008 TC (+40%).",
+      "previous_value": "0.0057",
+      "new_value": "0.008",
+      "created_at": "2026-08-13T06:48:04.830Z"
+    },
+    {
+      "id": "audit_1786603684671_ny4b",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0057 TC (+40%).",
+      "previous_value": "0.0041",
+      "new_value": "0.0057",
+      "created_at": "2026-08-13T06:48:04.671Z"
+    },
+    {
+      "id": "audit_1786603684520_go3r",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0041 TC (+40%).",
+      "previous_value": "0.0029",
+      "new_value": "0.0041",
+      "created_at": "2026-08-13T06:48:04.520Z"
+    },
+    {
+      "id": "audit_1786603684383_2rtp",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0029 TC (+40%).",
+      "previous_value": "0.0021",
+      "new_value": "0.0029",
+      "created_at": "2026-08-13T06:48:04.383Z"
+    },
+    {
+      "id": "audit_1786603684214_anwn",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0021 TC (+40%).",
+      "previous_value": "0.0015",
+      "new_value": "0.0021",
+      "created_at": "2026-08-13T06:48:04.214Z"
+    },
+    {
+      "id": "audit_1786603684007_o022",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0015 TC (+40%).",
+      "previous_value": "0.0011",
+      "new_value": "0.0015",
+      "created_at": "2026-08-13T06:48:04.007Z"
+    },
+    {
+      "id": "audit_1786603683722_b22f",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0011 TC (+40%).",
+      "previous_value": "0.0008",
+      "new_value": "0.0011",
+      "created_at": "2026-08-13T06:48:03.722Z"
+    },
+    {
+      "id": "audit_1786603683319_tasl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0008 TC (+40%).",
+      "previous_value": "0.0006",
+      "new_value": "0.0008",
+      "created_at": "2026-08-13T06:48:03.319Z"
+    },
+    {
+      "id": "audit_1786603682779_amnr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0006 TC (+40%).",
+      "previous_value": "0.0004",
+      "new_value": "0.0006",
+      "created_at": "2026-08-13T06:48:02.779Z"
+    },
+    {
+      "id": "audit_1786603682022_a6xg",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0004 TC (+40%).",
+      "previous_value": "0.0003",
+      "new_value": "0.0004",
+      "created_at": "2026-08-13T06:48:02.022Z"
+    },
+    {
+      "id": "audit_1786603681118_n745",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_SURGE",
+      "details": "📈 MARKET SURGE TRIGGERED BY ADMIN Llaserboom1! Exchange rate spiked to 1M Donut Cash = 0.0003 TC (+40%).",
+      "previous_value": "0.0002",
+      "new_value": "0.0003",
+      "created_at": "2026-08-13T06:48:01.118Z"
+    },
+    {
+      "id": "audit_1786603353130_gfua",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0002 TC (-35%).",
+      "previous_value": "0.0003",
+      "new_value": "0.0002",
+      "created_at": "2026-08-13T06:42:33.130Z"
+    },
+    {
+      "id": "audit_1786603352637_r2jo",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0003 TC (-35%).",
+      "previous_value": "0.0004",
+      "new_value": "0.0003",
+      "created_at": "2026-08-13T06:42:32.637Z"
+    },
+    {
+      "id": "audit_1786603351659_7717",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0004 TC (-35%).",
+      "previous_value": "0.0006",
+      "new_value": "0.0004",
+      "created_at": "2026-08-13T06:42:31.659Z"
+    },
+    {
+      "id": "audit_1786603350177_eylk",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0006 TC (-35%).",
+      "previous_value": "0.0009",
+      "new_value": "0.0006",
+      "created_at": "2026-08-13T06:42:30.177Z"
+    },
+    {
+      "id": "audit_1786603103811_amb9",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_APPROVED",
+      "details": "Approved deposit dep_1786603099032_tr3f for user Llaserboom1 (+900 TC)",
+      "created_at": "2026-08-13T06:38:23.811Z"
+    },
+    {
+      "id": "audit_1786603099045_7rog",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_CREATED",
+      "details": "Submitted deposit request: 1,000,000,000,000 Donut Cash -> 900 TC",
+      "created_at": "2026-08-13T06:38:19.045Z"
+    },
+    {
+      "id": "audit_1786602984389_x4ci",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "EVENT_CREATED",
+      "details": "Created event: fuck all with 5 TC reward",
+      "created_at": "2026-08-13T06:36:24.389Z"
+    },
+    {
+      "id": "audit_1786602929396_bad4",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0009 TC (-35%).",
+      "previous_value": "0.0014",
+      "new_value": "0.0009",
+      "created_at": "2026-08-13T06:35:29.396Z"
+    },
+    {
+      "id": "audit_1786602929232_8xtv",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0014 TC (-35%).",
+      "previous_value": "0.0021",
+      "new_value": "0.0014",
+      "created_at": "2026-08-13T06:35:29.232Z"
+    },
+    {
+      "id": "audit_1786602929076_9i9o",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0021 TC (-35%).",
+      "previous_value": "0.0033",
+      "new_value": "0.0021",
+      "created_at": "2026-08-13T06:35:29.076Z"
+    },
+    {
+      "id": "audit_1786602928923_a44j",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0033 TC (-35%).",
+      "previous_value": "0.0051",
+      "new_value": "0.0033",
+      "created_at": "2026-08-13T06:35:28.923Z"
+    },
+    {
+      "id": "audit_1786602928769_or48",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0051 TC (-35%).",
+      "previous_value": "0.0078",
+      "new_value": "0.0051",
+      "created_at": "2026-08-13T06:35:28.769Z"
+    },
+    {
+      "id": "audit_1786602928574_e85x",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0078 TC (-35%).",
+      "previous_value": "0.012",
+      "new_value": "0.0078",
+      "created_at": "2026-08-13T06:35:28.574Z"
+    },
+    {
+      "id": "audit_1786602928415_svpi",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.012 TC (-35%).",
+      "previous_value": "0.0184",
+      "new_value": "0.012",
+      "created_at": "2026-08-13T06:35:28.415Z"
+    },
+    {
+      "id": "audit_1786602928160_ov0l",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0184 TC (-35%).",
+      "previous_value": "0.0283",
+      "new_value": "0.0184",
+      "created_at": "2026-08-13T06:35:28.160Z"
+    },
+    {
+      "id": "audit_1786602927993_s2x1",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0283 TC (-35%).",
+      "previous_value": "0.0436",
+      "new_value": "0.0283",
+      "created_at": "2026-08-13T06:35:27.993Z"
+    },
+    {
+      "id": "audit_1786602927803_u1lg",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0436 TC (-35%).",
+      "previous_value": "0.0671",
+      "new_value": "0.0436",
+      "created_at": "2026-08-13T06:35:27.803Z"
+    },
+    {
+      "id": "audit_1786602927642_p6o3",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.0671 TC (-35%).",
+      "previous_value": "0.1033",
+      "new_value": "0.0671",
+      "created_at": "2026-08-13T06:35:27.642Z"
+    },
+    {
+      "id": "audit_1786602927434_uovm",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.1033 TC (-35%).",
+      "previous_value": "0.1589",
+      "new_value": "0.1033",
+      "created_at": "2026-08-13T06:35:27.434Z"
+    },
+    {
+      "id": "audit_1786602927179_h51h",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.1589 TC (-35%).",
+      "previous_value": "0.2444",
+      "new_value": "0.1589",
+      "created_at": "2026-08-13T06:35:27.179Z"
+    },
+    {
+      "id": "audit_1786602926164_vdym",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.2444 TC (-35%).",
+      "previous_value": "0.376",
+      "new_value": "0.2444",
+      "created_at": "2026-08-13T06:35:26.164Z"
+    },
+    {
+      "id": "audit_1786602924895_uywt",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.376 TC (-35%).",
+      "previous_value": "0.5785",
+      "new_value": "0.376",
+      "created_at": "2026-08-13T06:35:24.895Z"
+    },
+    {
+      "id": "audit_1786602899946_jkmk",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "MARKET_SHOCK_CRASH",
+      "details": "📉 MARKET CRASH TRIGGERED BY ADMIN Llaserboom1! Exchange rate dropped to 1M Donut Cash = 0.5785 TC (-35%).",
+      "previous_value": "0.89",
+      "new_value": "0.5785",
+      "created_at": "2026-08-13T06:34:59.946Z"
+    },
+    {
+      "id": "audit_1786602894818_cfl5",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T06:34:54.818Z"
+    },
+    {
+      "id": "audit_1786598307865_ckh5",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "GLOBAL_BROADCAST_SENT",
+      "details": "Broadcast: testing - fuckc u hehe",
+      "created_at": "2026-08-13T05:18:27.865Z"
+    },
+    {
+      "id": "audit_1786598268846_qzbg",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "VIP_TITLE_ASSIGNED",
+      "details": "Assigned badge [👑 TOTEM KING] to owner",
+      "created_at": "2026-08-13T05:17:48.846Z"
+    },
+    {
+      "id": "audit_1786598256106_9qnu",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "AI_SECURITY_SCAN_COMPLETED",
+      "details": "Ran AI Risk Scanner on all active accounts",
+      "created_at": "2026-08-13T05:17:36.106Z"
+    },
+    {
+      "id": "audit_1786597705568_3206",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_APPROVED",
+      "details": "Approved deposit dep_1786597698726_ibsr for user Llaserboom1 (+890000 TC)",
+      "created_at": "2026-08-13T05:08:25.568Z"
+    },
+    {
+      "id": "audit_1786597698726_m36i",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "DEPOSIT_CREATED",
+      "details": "Submitted deposit request: 1,000,000,000,000 Donut Cash -> 890000 TC",
+      "created_at": "2026-08-13T05:08:18.726Z"
+    },
+    {
+      "id": "audit_1786596620327_kydr",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "TC_RAIN_TRIGGERED",
+      "details": "Distributed 25 TC rain across 4 users (+6.25 TC each)",
+      "created_at": "2026-08-13T04:50:20.327Z"
+    },
+    {
+      "id": "audit_1786596613523_pka1",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "GAME_SETTINGS_UPDATED",
+      "details": "Updated house edge, game toggles & limits",
+      "created_at": "2026-08-13T04:50:13.523Z"
+    },
+    {
+      "id": "audit_1786596598029_ke4v",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "CHAT_SLOWMODE_TOGGLED",
+      "details": "Chat slowmode: true",
+      "created_at": "2026-08-13T04:49:58.029Z"
+    },
+    {
+      "id": "audit_1786596308768_csd8",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "GAME_SETTINGS_UPDATED",
+      "details": "Updated house edge, game toggles & limits",
+      "created_at": "2026-08-13T04:45:08.768Z"
+    },
+    {
+      "id": "audit_1786596307632_26er",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "CHAT_CLEARED",
+      "details": "Cleared global chat messages history",
+      "created_at": "2026-08-13T04:45:07.632Z"
+    },
+    {
+      "id": "audit_1786596307548_i7aj",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "CHAT_CLEARED",
+      "details": "Cleared global chat messages history",
+      "created_at": "2026-08-13T04:45:07.548Z"
+    },
+    {
+      "id": "audit_1786596305618_dtbc",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "CHAT_CLEARED",
+      "details": "Cleared global chat messages history",
+      "created_at": "2026-08-13T04:45:05.618Z"
+    },
+    {
+      "id": "audit_1786596300996_mjlz",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "GAME_SETTINGS_UPDATED",
+      "details": "Updated house edge, game toggles & limits",
+      "created_at": "2026-08-13T04:45:00.996Z"
+    },
+    {
+      "id": "audit_1786596272379_74o0",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "GLOBAL_BROADCAST_SENT",
+      "details": "Broadcast: adasdasd - asdasd",
+      "created_at": "2026-08-13T04:44:32.379Z"
+    },
+    {
+      "id": "audit_1786596159699_mbyx",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "TC_RAIN_TRIGGERED",
+      "details": "Distributed 25 TC rain across 4 users (+6.25 TC each)",
+      "created_at": "2026-08-13T04:42:39.699Z"
+    },
+    {
+      "id": "audit_1786594707295_5kqw",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "BALANCE_ADJUSTED",
+      "details": "Adjusted balance of owner from 1000 to 10000 TC. Reason: n",
+      "previous_value": "1000",
+      "new_value": "10000",
+      "reason": "n",
+      "created_at": "2026-08-13T04:18:27.295Z"
+    },
+    {
+      "id": "audit_1786594695079_spt2",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "RATE_CHANGED",
+      "details": "Updated DonutSMP exchange rate from 0.87 to 0.89",
+      "previous_value": "0.87",
+      "new_value": "0.89",
+      "created_at": "2026-08-13T04:18:15.079Z"
+    },
+    {
+      "id": "audit_1786594682761_08fh",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "Llaserboom1",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T04:18:02.761Z"
+    },
+    {
+      "id": "audit_1786593717029_s3pl",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "nroxxu",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T04:01:57.029Z"
+    },
+    {
+      "id": "audit_1786593704162_5dpk",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "nroxxu",
+      "action": "USER_LOGIN",
+      "details": "User logged in",
+      "created_at": "2026-08-13T04:01:44.162Z"
+    },
+    {
+      "id": "audit_1786593230451_1lff",
+      "user_id": "user_1786593230447_0ra8",
+      "username": "nroxxu",
+      "action": "USER_REGISTERED",
+      "details": "New account created: nroxxu (Nr0xXy)",
+      "created_at": "2026-08-13T03:53:50.451Z"
+    },
+    {
+      "id": "audit_1",
+      "user_id": "user_owner_1",
+      "username": "owner",
+      "action": "CONVERSION_RATE_INITIALIZED",
+      "details": "Set default base conversion rate to 0.87 TC per 1M Donut Cash",
+      "created_at": "2026-08-13T03:36:24.930Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1786602984389",
+      "title": "fuck all",
+      "description": "start fucking",
+      "reward_tc": 5,
+      "category": "GIVEAWAY",
+      "badge": "ACTIVE",
+      "start_time": "2026-08-13T06:36:24.389Z",
+      "end_time": "2026-08-20T06:36:24.389Z",
+      "is_active": true,
+      "participants": [
+        "user_1786593230447_0ra8"
+      ],
+      "claimed_users": [
+        "user_1786593230447_0ra8"
+      ],
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T06:36:24.389Z"
+    },
+    {
+      "id": "evt_double_xp_1",
+      "title": "🔥 Double XP Weekend Surge",
+      "description": "Gain 2x Level XP on every wager across Jackpot, Crash, Mines, Coin Flip, and Roulette! Plus 10 TC event claim reward!",
+      "reward_tc": 10,
+      "category": "DOUBLE_XP",
+      "badge": "ACTIVE",
+      "start_time": "2026-08-13T04:26:11.797Z",
+      "end_time": "2026-08-20T04:26:11.797Z",
+      "is_active": true,
+      "participants": [
+        "user_1786593230447_0ra8"
+      ],
+      "claimed_users": [
+        "user_1786593230447_0ra8"
+      ],
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T04:26:11.797Z"
+    },
+    {
+      "id": "evt_high_roller_1",
+      "title": "🏆 DonutSMP High Roller Tournament",
+      "description": "Top wagerers on DonutSMP TotemCoin this week win an exclusive 50 TC Bonus reward and Legend Badge!",
+      "reward_tc": 50,
+      "category": "TOURNAMENT",
+      "badge": "FEATURED",
+      "start_time": "2026-08-13T04:26:11.797Z",
+      "end_time": "2026-08-18T04:26:11.797Z",
+      "is_active": true,
+      "participants": [
+        "user_1786593230447_0ra8"
+      ],
+      "claimed_users": [
+        "user_1786593230447_0ra8"
+      ],
+      "created_by": "Llaserboom1",
+      "created_at": "2026-08-13T04:26:11.797Z"
+    }
+  ],
+  "forum_posts": [
+    {
+      "id": "post_1",
+      "user_id": "user_owner_nroxxy",
+      "username": "Llaserboom1",
+      "role": "owner",
+      "title": "Welcome to TotemCoin Official Platform!",
+      "content": "Convert your DonutSMP in-game money into TC, play arena games, and participate in daily events! In-game payment command is /pay Llaserboom1 [amount].",
+      "category": "GENERAL",
+      "likes": [
+        "user_owner_nroxxy"
+      ],
+      "replies_count": 5,
+      "created_at": "2026-08-13T04:26:11.797Z"
+    }
+  ],
+  "price_alerts": [],
+  "active_mines_sessions": {
+    "user_1786593230447_0ra8": {
+      "user_id": "user_1786593230447_0ra8",
+      "wager": 2,
+      "mines": 3,
+      "mine_locations": [
+        12,
+        24,
+        11
+      ],
+      "revealed_tiles": [
+        12
+      ],
+      "is_active": false,
+      "start_time": "2026-08-13T10:08:33.763Z"
+    }
+  },
+  "active_blackjack_sessions": {
+    "user_1786593230447_0ra8": {
+      "user_id": "user_1786593230447_0ra8",
+      "wager": 8000,
+      "player_hand": [
+        {
+          "suit": "♦",
+          "value": "3",
+          "rank": 3
+        },
+        {
+          "suit": "♠",
+          "value": "K",
+          "rank": 10
+        },
+        {
+          "suit": "♣",
+          "value": "A",
+          "rank": 11
+        },
+        {
+          "suit": "♣",
+          "value": "J",
+          "rank": 10
+        }
+      ],
+      "dealer_hand": [
+        {
+          "suit": "♠",
+          "value": "10",
+          "rank": 10,
+          "hidden": false
+        },
+        {
+          "suit": "♥",
+          "value": "Q",
+          "rank": 10,
+          "hidden": false
+        }
+      ],
+      "is_active": false,
+      "start_time": "2026-08-13T10:07:32.292Z"
+    }
+  }
+}

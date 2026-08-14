@@ -1,0 +1,6 @@
+{
+  "name": "TotemCoin Virtual Economy",
+  "description": "DonutSMP virtual currency platform with real-time conversion index, market charts, TotemAI analyst, mini-games (Coinflip, Dice, Crash), live chat, and portfolio tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
